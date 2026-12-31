@@ -1,0 +1,12 @@
+{
+  "name": "billingman",
+  "version": "1.0.0",
+  "description": "BillingMan for Gemini: ask about your shop's sales, GST, stock, losing items and dues, and set up products and recipes. Every change waits for your approval in BillingMan.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "billingman": {
+      "httpUrl": "https://mcp.billingman.in/mcp",
+      "timeout": 30000
+    }
+  }
+}
